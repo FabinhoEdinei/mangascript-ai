@@ -1,0 +1,1 @@
+# mangascript-ai
